@@ -1,0 +1,4 @@
+.env
+telegram_user.session
+telegram_user.session-journal
+__pycache__/
